@@ -1,0 +1,141 @@
+NumPy
+=====
+
+NumPy is a Python library used for working with arrays.
+
+NumPy stands for Numerical Python.
+
+NumPy arrays are stored at one continuous place in memory unlike lists, so processes can access and manipulate them very efficiently.
+
+====================================================================
+
+
+
+nums = [1, 2, 3, 4, 5]
+
+result = []
+for x in nums:
+    result.append(x + 1)
+
+print(result)
+
+
+
+nums = [1, 2, 3, 4, 5] 
+for i in range(len(nums)):
+ nums[i] = nums[i] + 1
+ print(nums)
+
+
+
+a = []
+a.append(5+1)
+print(a)
+
+
+import numpy as np
+my_array = np.array([1,2,3,4,5])
+my_array + 1
+              
+
+import numpy as np
+x = np.array([1, 2, 3, 4, 5])
+print(x)
+print(type(x))
+
+
+arr = np.array([1, 2, "hello"])
+
+print(arr)
+
+//
+
+import numpy as np
+x = np.array([[1,2,3,4,5], [6,7,8,9,10], [11,12,13,14,15]])
+print(x[1, 2])
+print(x.shape)   # (3, 5) → 3 rows, 5 columns
+print(x.ndim)    # 2     → 2D array
+print(x.dtype)   # int64 → Data type of elements
+
+//
+
+import numpy as np
+x = np.array([[[1, 2, 3], [4, 5, 6]], [[7, 8, 9], [10, 11, 12]]])
+print(x[1, 0, 1])
+
+The first number is for 1st dimension
+The second number is for 2nd dimension
+The third number is for 3rd dimension
+
+//
+
+import numpy as np
+x = np.array([[1, 2, 3], [4, 5, 6]])
+for i in x:
+  print(i)
+
+//
+
+Where
+=====
+
+import numpy as np
+x = np.array([10, 20, 30, 40, 30, 30])
+y = np.where(x == 30)
+print(y)
+
+//
+
+import numpy as np
+x = np.array([10, 20, 30, 40, 30, 30])
+y = np.where(x > 25)
+print(y)
+
+//
+
+import numpy as np
+mark = np.array([95, 85, 75, 45])
+status = np.where(mark >= 50, "Pass", "Fail")
+print(status)
+
+//
+
+import numpy as np
+price = np.array([10000, 25000, 30000, 15000])
+discounted_price = np.where(price > 20000, price - (price * 0.1), price)
+print(discounted_price)
+
+//
+
+import numpy as np
+data = np.array([45, -1, 78, 0, -1, 90])  # -1 means "missing"
+cleaned = np.where(data == -1, np.nan, data)
+print(cleaned)
+
+//
+
+Random
+======
+
+import numpy as np
+from numpy import random
+df = random.rand(2, 3) * 10000  # 2 rows and 3 columns
+print(df)
+
+import numpy as np
+from numpy import random
+x = random.randint(100)
+print(x)
+
+rand() returns floats 
+randint() returns whole numbers which is useful good data simulation.
+
+import numpy as np
+from numpy import random
+ages = np.random.randint(1, 10)
+print(ages)
+
+import numpy as np
+from numpy import random
+ages = np.random.randint(1, 10, size=3)
+print(ages)
